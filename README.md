@@ -1,20 +1,20 @@
 # TG OSINT Toolkit (Termux)
 
-جعبه‌ابزار خط فرمان برای OSINT تلگرام که در **Termux** روی اندروید اجرا می‌شه.
+A command-line Telegram OSINT toolbox for **Termux on Android**.
 
-## ✨ امکانات
-- 📱 رابط تعاملی فارسی + رنگ
-- 🔍 جستجو در ابزارها با کلیدواژه
-- 📂 دسته‌بندی: جستجو / ربات / CLI
-- 🚀 اجرای خودکار: لینک‌ها با `termux-open-url` باز می‌شن
-- ⚙️  ابزارهای CLI نصب و اجرا می‌شن (pipx / pip / git)
-- 📋 کپی لینک در کلیپ‌بورد اگه باز کردن ممکن نبود
+## Features
+- Interactive terminal UI with colors
+- Keyword search across all tools
+- Categories: Search / Bots / CLI Tools
+- Auto-open URLs via `termux-open-url`
+- Auto-install & run CLI tools (pipx / pip / git)
+- Clipboard fallback if opening fails
 
-## 📦 نصب
+## Install
 
-### روش ۱: کلون مستقیم
+### Option 1 — Direct clone
 ```bash
 pkg install python termux-api git
-git clone https://github.com/USER/tg-osint.git
-cd tg-osint
+git clone https://github.com/mrx3421/Osint-telegram.git
+cd Osint-telegram
 python tg_osint.py
